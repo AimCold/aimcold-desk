@@ -91,6 +91,7 @@ section {
 }
 article,
 figure {
+  border-radius: 60% 0 0 60%; 
     margin: 0;
     padding: 8px;
     background: #d4d4d4;
@@ -147,10 +148,10 @@ figcaption {
     transition: transform 0.4s ease;
 }
 
-/* Left drawer: 24px peeking out on the left edge */
 #left-drawer {
+  border-radius: 60% 0 0 60%; 
     top: 50%;
-    left: -24px;
+    left: -10px;
     width: 220px;
     height: 210px;
     padding-left: 24px;
@@ -173,4 +174,28 @@ figcaption {
 
 #top-drawer:hover {
     transform: translateX(-50%) translateY(-150px);
+}
+#bottom-drawer {
+    bottom: -24px;
+    left: 50%;
+    width: 260px;
+    padding: 12px;
+    transform: translateX(-50%);
+}
+
+#bottom-drawer:hover {
+    transform: translateX(-50%) translateY(150px);
+}
+#right-drawer {
+    top: 50%;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 24px;
+    padding-right: 24px;
+    transform: translateY(-50%);
+}
+
+#right-drawer:hover {
+    transform: translateY(-50%) translateX(165px);
 }
