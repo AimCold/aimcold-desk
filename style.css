@@ -59,8 +59,8 @@ section {
   height: 100%;
   border-radius: 50%;
   padding-top: 24px;
-  background-color: #d4d4d4;
-  background-image: url("https://www.transparenttextures.com/patterns/argyle.png");
+  background-color: #00122e;
+  background-image: url("https://www.transparenttextures.com/patterns/brushed-alum.png");
   border: 3px solid #362307;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
@@ -76,7 +76,7 @@ section {
   position: relative;
   border-top-left-radius: 4px;
   border-bottom-left-radius: 4px;
-  background-color: #fff2aa;
+  background-color: #fff372;
   border-left: 6px solid #754a18;
 }
 
@@ -190,4 +190,30 @@ figcaption {
 }
 .channel a {
 color: #fff;
+}
+.desk-item {
+    position: absolute;
+    z-index: 2; 
+    pointer-events: none;
+}
+
+#item-tower {
+    width: 90px;
+    top: 25px;
+    left: 60px;
+    transform: rotate(-8deg);
+}
+
+#item-ironman {
+    width: 110px;
+    bottom: 20px;
+    left: 85px;
+    transform: rotate(-12deg);
+}
+
+#item-ultron {
+    width: 120px;
+    top: 45px;
+    right: 45px;
+    transform: rotate(10deg);
 }
