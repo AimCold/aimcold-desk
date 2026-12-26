@@ -89,15 +89,6 @@ section {
   font-size: 1rem;
   line-height: 24px;
 }
-article,
-figure {
-  border-radius: 60% 0 0 60%; 
-    margin: 0;
-    padding: 8px;
-    background: #d4d4d4;
-    font-size: 0.9rem;
-}
-
 article h2,
 article p {
     margin: 0 0 6px;
@@ -125,19 +116,6 @@ figcaption {
     margin-top: 4px;
 }
 
-.song {
-    margin: 8px 0 0;
-}
-
-.song a {
-    display: inline-block;
-    padding: 4px 6px;
-    background: #d4d4d4;
-    color: #000000;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 0.8rem;
-}
 .drawer {
     position: absolute;
     z-index: 1;
@@ -149,7 +127,7 @@ figcaption {
 }
 
 #left-drawer {
-  border-radius: 60% 0 0 60%; 
+  border-radius: 50% 0 0 50%; 
     top: 50%;
     left: -10px;
     width: 220px;
@@ -165,7 +143,8 @@ figcaption {
 
 /* Bottom drawer: 24px peeking out on the bottom edge */
 #top-drawer {
-   top: -24px;
+  border-radius: 50% 50% 0 0;
+   top: -10px;
     left: 50%;
     width: 260px;
     padding: 12px;
@@ -176,7 +155,8 @@ figcaption {
     transform: translateX(-50%) translateY(-150px);
 }
 #bottom-drawer {
-    bottom: -24px;
+  border-radius: 0 0 50% 50%;
+    bottom: -10px;
     left: 50%;
     width: 260px;
     padding: 12px;
@@ -187,8 +167,9 @@ figcaption {
     transform: translateX(-50%) translateY(150px);
 }
 #right-drawer {
+   border-radius: 0 50% 50% 0 ; 
     top: 50%;
-    right: -24px;
+    right: -10px;
     width: 220px;
     height: 210px;
     padding-left: 24px;
